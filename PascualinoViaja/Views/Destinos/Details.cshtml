@@ -1,0 +1,11 @@
+@model PascualinoViaja.Models.Destino
+
+<h2>Detalles del Destino</h2>
+
+<p><strong>IdDestino:</strong> @Model.IdDestino</p>
+<p><strong>Nombre:</strong> @Model.Nombre</p>
+<p><strong>Descripcion:</strong> @Model.Descripcion</p>
+<p><strong>Hotel:</strong> @(Model.AplicaHotel ? Model.Hotel : "No aplica")</p>
+<p><strong>Precio:</strong> @Model.Precio</p>
+
+<a class="btn btn-secondary" href="/Destinos">Volver</a>

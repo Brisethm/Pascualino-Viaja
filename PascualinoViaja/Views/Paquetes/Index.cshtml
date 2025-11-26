@@ -1,0 +1,36 @@
+@model IEnumerable<PascualinoViaja.Models.Paquete>
+
+<h2>Paquetes</h2>
+
+<p>
+    <a class="btn btn-primary" href="/Paquetes/Create">Crear nuevo Paquete</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>IdPaquete</th>
+            <th>Nombre</th>
+            <th>Descripcion</th>
+            <th>Precio</th>
+            <th></th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var d in Model)
+        {
+            <tr>
+                <td>@d.IdPaquete</td>
+                <td>@d.Nombre</td>
+                <td>@d.Descripcion</td>
+                <td>@d.Precio</td>
+                <td>
+                    <a href="/Paquetes/Details/@d.Id">Detalles</a> |
+                    <a href="/Paquetes/Update/@d.Id">Editar</a> |
+                    <a href="/Paquetes/Delete/@d.Id">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

@@ -1,0 +1,35 @@
+@model PascualinoViaja.Models.Reserva
+
+<h2>Editar Reserva</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+
+     <div class="form-group">
+        <label>IdReserva</label>
+        <input class="form-control" asp-for="IdReserva" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>IdDestino</label>
+        <input class="form-control" asp-for="IdDestino" />
+    </div>
+    <br>
+
+    <div class="form-group">
+        <label>Nombre</label>
+        <input class="form-control" asp-for="Nombre" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Teléfono</label>
+        <input class="form-control" asp-for="Telefono" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Correo</label>
+        <input class="form-control" asp-for="Correo" />
+    </div>
+     <br>
+    <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+</form>

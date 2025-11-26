@@ -1,0 +1,38 @@
+@model IEnumerable<PascualinoViaja.Models.Reserva>
+
+<h2>Reservas</h2>
+
+<p>
+    <a class="btn btn-primary" href="/Reservas/Create">Crear nueva reserva</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>IdReserva</th>
+            <th>IdDestino</th>
+            <th>Nombre</th>
+            <th>Teléfono</th>
+            <th>Correo</th>
+            <th></th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var d in Model)
+        {
+            <tr>
+                <td>@d.IdReserva</td>
+                <td>@d.IdDestino</td>
+                <td>@d.Nombre</td>
+                <td>@d.Telefono</td>
+                <td>@d.Correo</td>
+                <td>
+                    <a href="/Reservas/Details/@d.Id">Detalles</a> |
+                    <a href="/Reservas/Update/@d.Id">Editar</a> |
+                    <a href="/Reservas/Delete/@d.Id">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

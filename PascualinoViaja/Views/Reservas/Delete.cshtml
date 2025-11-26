@@ -1,0 +1,12 @@
+@model PascualinoViaja.Models.Reserva
+
+<h2>Eliminar Reserva</h2>
+<p>¿Seguro que deseas eliminar esta reserva?</p>
+
+<p><strong>@Model.Nombre</strong></p>
+
+<form method="post" action="/Reservas/DeleteConfirmado">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a class="btn btn-secondary" href="/Reservas">Cancelar</a>
+</form>

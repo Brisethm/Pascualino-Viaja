@@ -1,0 +1,30 @@
+@model PascualinoViaja.Models.Paquete
+
+<h2>Editar Paquete</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label>IdPaquete</label>
+        <input class="form-control" asp-for="IdPaquete" />
+    </div>
+    <br>
+
+    <div class="form-group">
+        <label>Nombre</label>
+        <input class="form-control" asp-for="Nombre" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Descripcion</label>
+        <input class="form-control" asp-for="Descripcion" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Precio</label>
+        <input type="number" class="form-control" asp-for="Precio" />
+    </div>
+     <br>
+    <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+</form>

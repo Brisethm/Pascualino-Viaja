@@ -1,0 +1,39 @@
+@model PascualinoViaja.Models.Destino
+
+<h2>Editar Destino</h2>
+
+<form method="post">
+    <input type="hidden" asp-for="Id" />
+
+    <div class="form-group">
+        <label>IdDestino</label>
+        <input class="form-control" asp-for="IdDestino" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Nombre</label>
+        <input class="form-control" asp-for="Nombre" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Descripcion</label>
+        <textarea class="form-control" asp-for="Descripcion"></textarea>
+    </div>
+    <br>
+    <div class="form-group">
+        <label>AplicaHotel</label>
+        <input type="checkbox" asp-for="AplicaHotel" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Hotel</label>
+        <input class="form-control" asp-for="Hotel" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Precio</label>
+        <input type="number" class="form-control" asp-for="Precio" />
+    </div>
+    <br>
+    <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+</form>

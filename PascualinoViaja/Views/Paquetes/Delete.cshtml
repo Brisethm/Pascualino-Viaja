@@ -1,0 +1,12 @@
+@model PascualinoViaja.Models.Paquete
+
+<h2>Eliminar Paquete</h2>
+<p>¿Seguro que deseas eliminar esta Paquete?</p>
+
+<p><strong>@Model.Nombre</strong></p>
+
+<form method="post" action="/Paquetes/DeleteConfirmado">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a class="btn btn-secondary" href="/Paquetes">Cancelar</a>
+</form>

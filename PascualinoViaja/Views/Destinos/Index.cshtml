@@ -1,0 +1,36 @@
+@model IEnumerable<PascualinoViaja.Models.Destino>
+
+<h2>Destinos</h2>
+
+<p>
+    <a class="btn btn-primary" href="/Destinos/Create">Crear nuevo destino</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>IdDestino</th>
+            <th>Nombre</th>
+            <th>Precio</th>
+            <th>Hotel</th>
+            <th></th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var d in Model)
+        {
+            <tr>
+                <td>@d.IdDestino</td>
+                <td>@d.Nombre</td>
+                <td>@d.Precio</td>
+                <td>@(d.AplicaHotel ? d.Hotel : "No aplica")</td>
+                <td>
+                    <a href="/Destinos/Details/@d.Id">Detalles</a> |
+                    <a href="/Destinos/Update/@d.Id">Editar</a> |
+                    <a href="/Destinos/Delete/@d.Id">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

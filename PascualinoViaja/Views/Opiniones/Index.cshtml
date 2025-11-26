@@ -1,0 +1,36 @@
+@model IEnumerable<PascualinoViaja.Models.Opinion>
+
+<h2>Opiniones</h2>
+
+<p>
+    <a class="btn btn-primary" href="/Opiniones/Create">Crear nueva Opinion</a>
+</p>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th>IdOpinion</th>
+            <th>Nombre</th>
+            <th>Estrellas</th>
+            <th>Comentario</th>
+            <th></th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var d in Model)
+        {
+            <tr>
+                <td>@d.IdOpinion</td>
+                <td>@d.Nombre</td>
+                <td>@d.Estrellas</td>
+                <td>@d.Comentario</td>
+                <td>
+                    <a href="/Opiniones/Details/@d.Id">Detalles</a> |
+                    <a href="/Opiniones/Update/@d.Id">Editar</a> |
+                    <a href="/Opiniones/Delete/@d.Id">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

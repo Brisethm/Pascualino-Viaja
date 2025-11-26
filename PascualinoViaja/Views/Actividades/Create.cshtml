@@ -1,0 +1,29 @@
+@model PascualinoViaja.Models.Actividad
+
+<h2>Crear Actividad</h2>
+
+<form method="post">
+
+    <div class="form-group">
+        <label>IdActividad</label>
+        <input class="form-control" asp-for="IdActividad" />
+    </div>
+    <br>
+
+    <div class="form-group">
+        <label>Nombre</label>
+        <input class="form-control" asp-for="Nombre" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Descripcion</label>
+        <input class="form-control" asp-for="Descripcion" />
+    </div>
+    <br>
+    <div class="form-group">
+        <label>Precio</label>
+        <input type="number" class="form-control" asp-for="Precio" />
+    </div>
+     <br>
+    <button type="submit" class="btn btn-primary">Guardar</button>
+</form>

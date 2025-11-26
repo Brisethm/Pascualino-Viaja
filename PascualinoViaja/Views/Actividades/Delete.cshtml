@@ -1,0 +1,12 @@
+@model PascualinoViaja.Models.Actividad
+
+<h2>Eliminar Actividad</h2>
+<p>¿Seguro que deseas eliminar esta Actividad?</p>
+
+<p><strong>@Model.Nombre</strong></p>
+
+<form method="post" action="/Actividades/DeleteConfirmado">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a class="btn btn-secondary" href="/Actividades">Cancelar</a>
+</form>
